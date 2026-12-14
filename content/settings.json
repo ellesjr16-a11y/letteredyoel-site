@@ -1,0 +1,16 @@
+{
+  "announcement": {
+    "show": true,
+    "text": "The Poems collection and the Prologue are now live.",
+    "linkText": "Explore the writing",
+    "link": "/writing"
+  },
+  "talks": [
+    {
+      "date": "17 June 2026",
+      "title": "Identity: The Enactment of Status in Conversation",
+      "place": "Sociological Institute · Czech Academy of Sciences, Prague",
+      "kind": "Talk · given"
+    }
+  ]
+}

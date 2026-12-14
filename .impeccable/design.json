@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T20:28:30+00:00",
+  "title": "Design System: Lettered Yoel",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d1d1f",
+        "tonalRamp": [
+          "#262627",
+          "#404044",
+          "#5e5e64",
+          "#7b7b84",
+          "#9b9ba1",
+          "#bababf",
+          "#dadadc",
+          "#f2f2f2"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#6e6e73",
+        "tonalRamp": [
+          "#262627",
+          "#414144",
+          "#5f5f63",
+          "#7d7d82",
+          "#9c9ca0",
+          "#bbbbbe",
+          "#dbdbdc",
+          "#f2f2f2"
+        ]
+      },
+      "ink-secondary-on-gray": {
+        "role": "neutral",
+        "displayName": "Ink Secondary on Gray",
+        "canonical": "#616165",
+        "tonalRamp": [
+          "#262627",
+          "#414143",
+          "#5f5f63",
+          "#7d7d82",
+          "#9c9ca0",
+          "#bbbbbe",
+          "#dbdbdc",
+          "#f2f2f2"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#616161",
+          "#808080",
+          "#9e9e9e",
+          "#bdbdbd",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "catalogue-gray": {
+        "role": "neutral",
+        "displayName": "Catalogue Gray",
+        "canonical": "#f5f5f7",
+        "tonalRamp": [
+          "#242429",
+          "#3c3c49",
+          "#56566c",
+          "#71718e",
+          "#9393a9",
+          "#b5b5c4",
+          "#d8d8df",
+          "#f1f1f3"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d2d2d7",
+        "tonalRamp": [
+          "#252527",
+          "#3f3f46",
+          "#5b5b67",
+          "#787887",
+          "#9898a4",
+          "#b9b9c1",
+          "#dadadd",
+          "#f2f2f3"
+        ]
+      },
+      "link-blue": {
+        "role": "primary",
+        "displayName": "Link Blue",
+        "canonical": "#0066cc",
+        "tonalRamp": [
+          "#11263b",
+          "#0a427b",
+          "#0061c2",
+          "#007fff",
+          "#3d9eff",
+          "#7abdff",
+          "#bddbfa",
+          "#ebf2f9"
+        ]
+      },
+      "action-blue": {
+        "role": "primary",
+        "displayName": "Action Blue",
+        "canonical": "#0071e3",
+        "tonalRamp": [
+          "#11263b",
+          "#0a427b",
+          "#0060c2",
+          "#007fff",
+          "#3d9eff",
+          "#7abcff",
+          "#bddbfa",
+          "#ebf2f9"
+        ]
+      },
+      "action-blue-hover": {
+        "role": "primary",
+        "displayName": "Action Blue Hover",
+        "canonical": "#0077ed",
+        "tonalRamp": [
+          "#11263b",
+          "#0a437b",
+          "#0061c2",
+          "#0080ff",
+          "#3d9fff",
+          "#7abdff",
+          "#bddbfa",
+          "#ebf2f9"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#1d1d1f",
+        "tonalRamp": [
+          "#262627",
+          "#404044",
+          "#5e5e64",
+          "#7b7b84",
+          "#9b9ba1",
+          "#bababf",
+          "#dadadc",
+          "#f2f2f2"
+        ]
+      },
+      "night-raised": {
+        "role": "neutral",
+        "displayName": "Night Raised",
+        "canonical": "#2c2c2e",
+        "tonalRamp": [
+          "#262627",
+          "#414144",
+          "#5f5f63",
+          "#7d7d82",
+          "#9c9ca0",
+          "#bbbbbe",
+          "#dbdbdc",
+          "#f2f2f2"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#f5f5f7",
+        "tonalRamp": [
+          "#242429",
+          "#3c3c49",
+          "#56566c",
+          "#71718e",
+          "#9393a9",
+          "#b5b5c4",
+          "#d8d8df",
+          "#f1f1f3"
+        ]
+      },
+      "night-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Night Ink Secondary",
+        "canonical": "#a1a1a6",
+        "tonalRamp": [
+          "#262627",
+          "#414144",
+          "#5e5e64",
+          "#7c7c83",
+          "#9b9ba1",
+          "#bbbbbf",
+          "#dadadc",
+          "#f2f2f2"
+        ]
+      },
+      "night-link": {
+        "role": "primary",
+        "displayName": "Night Link",
+        "canonical": "#2997ff",
+        "tonalRamp": [
+          "#11273b",
+          "#0a447b",
+          "#0064c2",
+          "#0083ff",
+          "#3da1ff",
+          "#7abfff",
+          "#bddcfa",
+          "#ebf2f9"
+        ]
+      },
+      "night-hairline": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "#424245",
+        "tonalRamp": [
+          "#262627",
+          "#414144",
+          "#5f5f63",
+          "#7d7d82",
+          "#9c9ca0",
+          "#bbbbbe",
+          "#dbdbdc",
+          "#f2f2f2"
+        ]
+      },
+      "nav-glass": {
+        "role": "neutral",
+        "displayName": "Nav Glass",
+        "canonical": "#fbfbfd",
+        "tonalRamp": [
+          "#1f1f2d",
+          "#303055",
+          "#414181",
+          "#5555aa",
+          "#7e7ebe",
+          "#a7a7d3",
+          "#d1d1e5",
+          "#f0f0f5"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field Border",
+        "canonical": "#86868b",
+        "tonalRamp": [
+          "#262627",
+          "#414143",
+          "#5f5f63",
+          "#7d7d82",
+          "#9c9ca0",
+          "#bbbbbe",
+          "#dbdbdc",
+          "#f2f2f2"
+        ]
+      },
+      "live-green": {
+        "role": "status",
+        "displayName": "Live Green",
+        "canonical": "#1a8f4c",
+        "tonalRamp": [
+          "#183524",
+          "#1b693d",
+          "#1ea457",
+          "#27d873",
+          "#5be194",
+          "#8febb6",
+          "#c6f0d8",
+          "#edf7f2"
+        ]
+      },
+      "error-red": {
+        "role": "status",
+        "displayName": "Error Red",
+        "canonical": "#c4001a",
+        "tonalRamp": [
+          "#3b1117",
+          "#7b0a19",
+          "#c2001a",
+          "#ff0022",
+          "#ff3d57",
+          "#ff7a8c",
+          "#fabdc5",
+          "#f9ebed"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero name only."
+      },
+      "h1": {
+        "displayName": "H1",
+        "purpose": "Profile, essay and page heroes."
+      },
+      "h2": {
+        "displayName": "H2",
+        "purpose": "Section heads and tile titles."
+      },
+      "h3": {
+        "displayName": "H3",
+        "purpose": "Card, panel, list and poem-row titles."
+      },
+      "h4": {
+        "displayName": "H4",
+        "purpose": "Item titles in rows, timelines, cards and steps."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The line under a hero headline."
+      },
+      "sub": {
+        "displayName": "Sub",
+        "purpose": "Tile and section supporting copy; chevron link rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Essay reading column at 680px measure."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Meta lines, tags, dates, field labels."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Global nav, local nav links and footer."
+      }
+    },
+    "shadows": [
+      {
+        "name": "hover-lift",
+        "value": "0 4px 10px rgba(0,0,0,0.04), 0 18px 40px rgba(0,0,0,0.08)",
+        "purpose": "Work cards on hover, with scale(1.012)."
+      },
+      {
+        "name": "hover-lift-single",
+        "value": "0 18px 40px rgba(0,0,0,0.08)",
+        "purpose": "Writing pieces on hover, with scale(1.012)."
+      },
+      {
+        "name": "artwork-float",
+        "value": "0 1px 2px rgba(0,0,0,0.06), 0 12px 32px rgba(0,0,0,0.08)",
+        "purpose": "The white address object in the Founder tile artwork."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 4px rgba(0,113,227,0.2)",
+        "purpose": "Focused inputs and textareas."
+      }
+    ],
+    "glass": [
+      {
+        "name": "global-nav",
+        "value": "rgba(251,251,253,0.8); backdrop-filter: saturate(180%) blur(20px)"
+      },
+      {
+        "name": "local-nav",
+        "value": "rgba(255,255,255,0.72); backdrop-filter: saturate(180%) blur(20px); border-bottom 1px rgba(0,0,0,0.16)"
+      }
+    ],
+    "focusRing": "2px solid #0071e3, offset 3px, radius 6px",
+    "motion": [
+      {
+        "name": "ease-house",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Transforms, chevron slide (0.3s), card lift (0.5s), menu (0.3 to 0.4s), reveals."
+      },
+      {
+        "name": "color-fade",
+        "value": "0.2s ease",
+        "purpose": "Colour and border changes on links, buttons, fields."
+      },
+      {
+        "name": "reveal",
+        "value": "1.2s ease-house; from opacity 0.25, blur 10px, translateY 12px; stagger 0.12s",
+        "purpose": "Hero entrance, behind prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "520px"
+      },
+      {
+        "name": "form",
+        "value": "600px"
+      },
+      {
+        "name": "md",
+        "value": "760px"
+      },
+      {
+        "name": "tablet",
+        "value": "834px"
+      },
+      {
+        "name": "nav",
+        "value": "860px"
+      },
+      {
+        "name": "lg",
+        "value": "960px"
+      }
+    ],
+    "fontLoading": "Geist via geist/font/sans (next/font), variable --font-geist-sans on <html>; font-feature-settings 'ss01'."
+  },
+  "components": [
+    {
+      "name": "Primary Pill Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled Action Blue pill for real form actions (subscribe, send brief).",
+      "html": "<button class=\"ds-btn\">Subscribe</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 22px;border-radius:980px;border:0;background:#0071e3;color:#fff;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:500;cursor:pointer;transition:background-color .2s ease}.ds-btn:hover{background:#0077ed}.ds-btn:active{background:#0068d1}.ds-btn:focus-visible{outline:2px solid #0071e3;outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Pill Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action: inset Action Blue ring that fills on hover.",
+      "html": "<button class=\"ds-btn-ghost\">Send a brief</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;min-height:44px;padding:11px 22px;border-radius:980px;border:0;background:transparent;color:#0071e3;box-shadow:inset 0 0 0 1px #0071e3;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif;font-size:17px;font-weight:500;cursor:pointer;transition:background-color .2s ease,color .2s ease}.ds-btn-ghost:hover,.ds-btn-ghost:active{background:#0071e3;color:#fff}.ds-btn-ghost:focus-visible{outline:2px solid #0071e3;outline-offset:3px}"
+    },
+    {
+      "name": "Chevron Link",
+      "kind": "custom",
+      "refersTo": "chevron-link",
+      "description": "Default call to action: Link Blue text with a sliding chevron.",
+      "html": "<div class=\"ds-links\"><a class=\"ds-more\" href=\"#\">Learn more<svg viewBox=\"0 0 10 16\" aria-hidden=\"true\"><path d=\"M2 1.5 8.5 8 2 14.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a><a class=\"ds-more\" href=\"#\">Get in touch<svg viewBox=\"0 0 10 16\" aria-hidden=\"true\"><path d=\"M2 1.5 8.5 8 2 14.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
+      "css": ".ds-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif;font-size:21px;letter-spacing:-0.012em}.ds-more{display:inline-flex;align-items:center;gap:2px;color:#0066cc;text-decoration:none}.ds-more svg{width:.62em;height:.62em;margin-left:4px;transform:translateY(.04em);transition:transform .3s cubic-bezier(0.16, 1, 0.3, 1)}.ds-more:hover{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}.ds-more:hover svg{transform:translate(3px,.04em)}.ds-more:focus-visible{outline:2px solid #0071e3;outline-offset:3px;border-radius:6px}.ds-more:active{color:#004f9e}"
+    },
+    {
+      "name": "Profile Tiles",
+      "kind": "card",
+      "refersTo": "tile",
+      "description": "Signature catalogue tiles, light and Night alternating.",
+      "html": "<div class=\"ds-tiles\"><article class=\"ds-tile\"><h2>The Founder</h2><p>From zero technical knowledge to a live product.</p><a href=\"#\">Learn more<svg viewBox=\"0 0 10 16\" aria-hidden=\"true\"><path d=\"M2 1.5 8.5 8 2 14.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></article><article class=\"ds-tile ds-dark\"><h2>Business &amp; Product</h2><p>Regional security operations, at scale.</p><a href=\"#\">Learn more<svg viewBox=\"0 0 10 16\" aria-hidden=\"true\"><path d=\"M2 1.5 8.5 8 2 14.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></article></div>",
+      "css": ".ds-tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif}.ds-tile{min-height:320px;border-radius:22px;padding:56px 32px 48px;background:#f5f5f7;color:#1d1d1f;text-align:center;display:flex;flex-direction:column;align-items:center}.ds-tile h2{margin:0;font-size:40px;font-weight:600;line-height:1.08;letter-spacing:-0.024em}.ds-tile p{margin:8px 0 18px;font-size:21px;line-height:1.38}.ds-tile a{display:inline-flex;align-items:center;color:#0066cc;font-size:17px;text-decoration:none}.ds-tile a svg{width:.62em;height:.62em;margin-left:6px;transition:transform .3s cubic-bezier(0.16, 1, 0.3, 1)}.ds-tile a:hover svg{transform:translateX(3px)}.ds-tile a:focus-visible{outline:2px solid #0071e3;outline-offset:3px;border-radius:6px}.ds-dark{background:#1d1d1f;color:#f5f5f7}.ds-dark p{color:#a1a1a6}.ds-dark a{color:#2997ff}"
+    },
+    {
+      "name": "Global Nav",
+      "kind": "nav",
+      "refersTo": "global-nav",
+      "description": "Sticky 48px glass bar with wordmark and 12.5px links.",
+      "html": "<nav class=\"ds-gnav\"><a class=\"ds-wm\" href=\"#\">Lettered Yoel</a><ul><li><a href=\"#\" aria-current=\"page\">Founder</a></li><li><a href=\"#\">Business</a></li><li><a href=\"#\">Writing</a></li><li><a href=\"#\">Contact</a></li></ul></nav>",
+      "css": ".ds-gnav{height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:rgba(251,251,253,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif}.ds-gnav ul{display:flex;gap:34px;margin:0;padding:0;list-style:none}.ds-gnav a{color:rgba(0,0,0,.8);font-size:12.5px;letter-spacing:-0.01em;text-decoration:none;transition:color .2s ease}.ds-gnav a:hover,.ds-gnav a[aria-current=page]{color:#000}.ds-gnav a:focus-visible{outline:2px solid #0071e3;outline-offset:3px;border-radius:6px}.ds-gnav .ds-wm{font-size:15px;font-weight:600;color:#1d1d1f;letter-spacing:-0.02em}"
+    },
+    {
+      "name": "Local Nav",
+      "kind": "nav",
+      "refersTo": "local-nav",
+      "description": "Profile sub-nav under the global nav: title left, anchors right.",
+      "html": "<nav class=\"ds-lnav\"><a class=\"ds-lt\" href=\"#\">The Founder</a><ul><li><a href=\"#\">Projects</a></li><li><a href=\"#\">How I build</a></li><li><a href=\"#\">Case study</a></li></ul></nav>",
+      "css": ".ds-lnav{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:rgba(255,255,255,.72);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.16);font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif}.ds-lt{font-size:21px;font-weight:600;letter-spacing:-0.02em;color:#1d1d1f;text-decoration:none}.ds-lnav ul{display:flex;gap:22px;margin:0;padding:0;list-style:none}.ds-lnav ul a{font-size:12.5px;color:#1d1d1f;opacity:.88;text-decoration:none}.ds-lnav ul a:hover{color:#0066cc;opacity:1}.ds-lnav a:focus-visible{outline:2px solid #0071e3;outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Specs",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Proof as large facts: big numerals over muted keys between hairlines.",
+      "html": "<dl class=\"ds-specs\"><div><dt>4</dt><dd>Profiles</dd></div><div><dt>2026</dt><dd>Live product</dd></div><div><dt>12</dt><dd>Talks</dd></div></dl>",
+      "css": ".ds-specs{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1px solid #d2d2d7;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif;color:#1d1d1f}.ds-specs div{padding:32px 24px 34px 0}.ds-specs div+div{padding-left:24px;border-left:1px solid #d2d2d7}.ds-specs dt{font-size:56px;font-weight:600;letter-spacing:-0.04em;line-height:1;font-variant-numeric:tabular-nums}.ds-specs dd{margin:10px 0 0;font-size:15px;color:#6e6e73}"
+    },
+    {
+      "name": "Card with Meta Line",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White card on gray: title first, meta line below, never a kicker above.",
+      "html": "<div class=\"ds-gray\"><article class=\"ds-card\"><h3>The Coloniser’s Retina</h3><p class=\"ds-meta\">Latest essay · May 2026</p><p class=\"ds-sub\">On semblance, borrowed lenses, and memory.</p><a href=\"#\">Read the essay<svg viewBox=\"0 0 10 16\" aria-hidden=\"true\"><path d=\"M2 1.5 8.5 8 2 14.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></article></div>",
+      "css": ".ds-gray{background:#f5f5f7;padding:24px;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif}.ds-card{background:#fff;border-radius:22px;padding:36px;color:#1d1d1f}.ds-card h3{margin:0;font-size:32px;font-weight:600;line-height:1.1;letter-spacing:-0.02em}.ds-meta{margin:8px 0 0;font-size:14px;color:#6e6e73}.ds-sub{margin:12px 0 20px;font-size:21px;line-height:1.38;color:#6e6e73}.ds-card a{display:inline-flex;align-items:center;color:#0066cc;font-size:17px;text-decoration:none}.ds-card a svg{width:.62em;height:.62em;margin-left:6px}.ds-card a:hover{text-decoration:underline}.ds-card a:focus-visible{outline:2px solid #0071e3;outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "52px field with #86868b border, blue focus halo, red invalid state.",
+      "html": "<label class=\"ds-field\"><span>Your email</span><input class=\"ds-input\" placeholder=\"name@example.com\"></label><label class=\"ds-field\"><span>Budget</span><input class=\"ds-input\" aria-invalid=\"true\" value=\"?\"><em>Pick a budget range.</em></label>",
+      "css": ".ds-field{display:grid;gap:6px;margin-bottom:16px;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif}.ds-field span{font-size:14px;font-weight:600;color:#1d1d1f}.ds-field em{font-style:normal;font-size:14px;color:#c4001a}.ds-input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;color:#1d1d1f;background:#fff;border:1px solid #86868b;border-radius:12px;padding:14px 16px;min-height:52px;transition:border-color .2s ease,box-shadow .2s ease}.ds-input:hover{border-color:#6e6e73}.ds-input:focus,.ds-input:focus-visible{outline:none;border-color:#0071e3;box-shadow:0 0 0 4px rgba(0,113,227,.2)}.ds-input[aria-invalid=true]{border-color:#e30000;background:#fff2f4}.ds-input:active{border-color:#0071e3}"
+    },
+    {
+      "name": "Choice Card",
+      "kind": "input",
+      "refersTo": "choice",
+      "description": "Radio choices as bordered cards; checked gets an inset Action Blue ring.",
+      "html": "<div class=\"ds-choices\"><label class=\"ds-choice\"><input type=\"radio\" name=\"k\" checked><span>Website</span></label><label class=\"ds-choice\"><input type=\"radio\" name=\"k\"><span>Brand identity</span></label></div>",
+      "css": ".ds-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-family:var(--font-geist-sans), -apple-system, 'Helvetica Neue', Arial, sans-serif}.ds-choice{position:relative}.ds-choice input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}.ds-choice span{display:flex;align-items:center;min-height:52px;padding:12px 16px;border-radius:12px;border:1px solid #86868b;font-size:15px;background:#fff;color:#1d1d1f;transition:all .2s ease}.ds-choice:hover span{border-color:#1d1d1f}.ds-choice input:checked+span{border-color:#0071e3;box-shadow:inset 0 0 0 1px #0071e3;background:#f2f8ff}.ds-choice input:focus-visible+span{outline:2px solid #0071e3;outline-offset:2px}.ds-choice input:active+span{background:#f2f8ff}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Flagship Catalogue",
+    "overview": "A personal site run like a flagship product site. Each of the four careers (Founder, Business & Product, Academic & Research, Creative) gets a tile the way a product line does, so four very different bodies of work read as one well-made catalogue. The register is the category standard executed at full craft: white and pale-gray surfaces, near-black tiles, one blue for links and one blue for actions, a single sans family with tight display tracking, and large centred headlines that say one thing each.\n\nThe interface stays quiet so the content does the selling. Proof is set as large facts (spec numerals, rows, timelines), never as decoration. Tile artwork is typographic and built from real content (a live address, a giant numeral, a question, a few lines of verse), not illustration. Navigation is the familiar apparatus: a translucent sticky global nav, a local sub-nav bar on every profile page, and a directory footer.\n\nThe world explicitly rejects the moody literary-portfolio look it replaced (cream paper, serif display, atmospheric texture) and rejects ornament generally: no gradients, no textures, no labels stacked above titles.",
+    "keyCharacteristics": [
+      "Light and near-black tiles alternating in a 12px-gutter grid with 22px corners.",
+      "One sans family (Geist via next/font), weight 600 for every heading, negative tracking that tightens as size grows.",
+      "Blue chevron links as the primary call to action; pill buttons only where a real form or action exists.",
+      "Hairline (#d2d2d7) dividers carry structure in lists, specs, rows and timelines.",
+      "Glass navigation: translucent white with saturate-and-blur behind it."
+    ],
+    "rules": [
+      {
+        "name": "The Two Blues Rule",
+        "body": "Link Blue is for text links; Action Blue is for filled controls and focus; Night Link is Link Blue's on-dark counterpart. Nothing else is blue, and no other hue is used for emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gray Contrast Rule",
+        "body": "Muted text on Catalogue Gray uses #616165, never #6e6e73.",
+        "section": "colors"
+      },
+      {
+        "name": "The Title-First Rule",
+        "body": "A heading is the first thing in its block. Context such as type, date or area goes in a `.meta-line` (14px, Ink Secondary, 8px below the title; 14px below an H1 or H2), never as a label or eyebrow above the title.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tracking Ladder Rule",
+        "body": "Tracking tightens as size grows (-0.006em at 14px to -0.03em at display). Never set a heading at zero or positive tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Alternation Rule",
+        "body": "Adjacent tiles never share a surface: light (Catalogue Gray or white) and Night alternate. The home 2x2 grid runs gray, dark / dark, gray, and paired compact tiles follow the same rule.",
+        "section": "layout"
+      },
+      {
+        "name": "The Earned Shadow Rule",
+        "body": "Shadows answer a pointer or lift a single object inside tile artwork. A container at rest never has one.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** alternate light and Night tiles so no two adjacent tiles share a surface.",
+      "**Do** lead every block with its heading and put context in a `.meta-line` below it (14px, Ink Secondary).",
+      "**Do** load Geist through next/font (`geist/font/sans`) and reference it as `var(--font-geist-sans)`.",
+      "**Do** use chevron links (Link Blue, 0.62em chevron) as the default call to action, and pill buttons only for real form actions.",
+      "**Do** round tiles, cards and panels at 22px and inset blocks at 18px.",
+      "**Do** separate list content with 1px #d2d2d7 hairlines (#424245 on Night).",
+      "**Do** use #616165 for muted text on #f5f5f7.",
+      "**Do** build tile artwork from real content: type, numbers, verse, live status."
+    ],
+    "donts": [
+      "**Don't** place an eyebrow, kicker or small label above a title.",
+      "**Don't** give a tile, card or panel a resting shadow; shadows are for hover lift, focused fields and one floating artwork object.",
+      "**Don't** use gradients, textures, serif display type or cream backgrounds; that is the literary-portfolio look this world replaced.",
+      "**Don't** introduce another blue or an accent hue for emphasis; green and red are status signals only.",
+      "**Don't** set headings at a weight other than 600 (the Giant numeral at 700 is the one exception) or with positive tracking.",
+      "**Don't** run reveal animation or smooth scroll without the reduced-motion guard."
+    ]
+  }
+}
