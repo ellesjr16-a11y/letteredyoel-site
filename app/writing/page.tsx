@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
+import desk from '@/public/photos/writing-desk.jpg';
 import WritingList from '@/components/WritingList';
 import { contact } from '@/lib/site';
 import { getPieces } from '@/lib/content';
@@ -15,6 +17,10 @@ export default function Writing() {
           thought, language and personal observation.
         </p>
       </section>
+      <figure className="wrap writing-photo">
+        <Image src={desk} alt="A writing desk in lamplight: an open notebook and pen, coffee and croissants, books, a laptop and a tablet." sizes="(max-width: 1100px) 100vw, 1040px" placeholder="blur" priority />
+        <figcaption className="photo-credit">Photograph: Lettered Studios</figcaption>
+      </figure>
       <section className="wrap" style={{ paddingBottom: 'clamp(72px, 9vw, 112px)' }}>
         <WritingList items={getPieces()} />
       </section>

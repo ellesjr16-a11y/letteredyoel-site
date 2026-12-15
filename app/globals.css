@@ -611,3 +611,6 @@ table.framework { width: 100%; border-collapse: collapse; font-size: 17px; }
 }
 .photo-credit { margin-top: 10px; font-size: 13px; color: var(--ink-2); }
 .about-roles { font-size: 17px; margin-top: 6px; }
+.writing-photo { margin: 0 auto clamp(56px, 7vw, 96px); }
+.writing-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+@media (max-width: 700px) { .writing-photo img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 30% 60%; } }
