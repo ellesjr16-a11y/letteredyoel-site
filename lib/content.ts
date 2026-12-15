@@ -205,7 +205,7 @@ export function getPieces(): Piece[] {
       date: '2025–26',
       title: 'PhD Proposal: Epistemic Identity in AI-Mediated Environments',
       text: 'Submission-ready qualitative longitudinal study. Post-phenomenological framework. Interpretive Phenomenological Analysis across 15 participants over 18 months.',
-      tags: ['IPA', 'Post-phenomenology', 'STS', 'Charles University'],
+      tags: ['IPA', 'Post-phenomenology', 'STS', 'Prospective PhD'],
       href: '/academic',
       status: 'View',
     },

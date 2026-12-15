@@ -46,7 +46,7 @@ export default function Academic() {
           </figure>
           <dl className="facts four" style={{ borderColor: '#333336' }}>
             {[
-              ['Institution', 'Charles University, Prague', 'Research interest'],
+              ['Stage', 'Prospective PhD', 'Programme and institution not yet decided'],
               ['Method', 'Qualitative phenomenological inquiry', 'Lived experience, authorship and epistemic agency'],
               ['Original concept', 'Phenomenological friction', 'The productive resistance that marks genuine intellectual agency'],
               ['Status', 'In active development', 'Open to supervisory conversations'],
@@ -119,7 +119,7 @@ export default function Academic() {
           <div className="timeline">
             <article className="tl">
               <p className="tl-when">Prospective<span className="muted">In development</span></p>
-              <div><h3 className="h4">PhD, research in development</h3><p className="muted">Charles University, Prague · area of interest</p><p className="body">Two research areas in active development: epistemic identity and agency in AI-mediated environments, and conceptual mediation across lifeworlds. Open to supervisory conversations with researchers working in adjacent areas.</p></div>
+              <div><h3 className="h4">PhD, research in development</h3><p className="muted">Prospective · programme and institution to be decided</p><p className="body">Two research areas in active development: epistemic identity and agency in AI-mediated environments, and conceptual mediation across lifeworlds. Open to supervisory conversations with researchers working in adjacent areas.</p></div>
             </article>
             <article className="tl">
               <p className="tl-when num">2025<span className="muted">Defended · Excellent</span></p>

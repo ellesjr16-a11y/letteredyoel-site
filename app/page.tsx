@@ -61,7 +61,7 @@ export default function Home() {
 
           <article className="tile">
             <h3 className="h2">Academic &amp; Research</h3>
-            <p className="sub muted">Epistemic identity and agency in AI-mediated environments. Charles University.</p>
+            <p className="sub muted">Epistemic identity and agency in AI-mediated environments. Prospective doctoral research.</p>
             <div className="links">
               <More href="/academic">Learn more</More>
               <More href={`mailto:${contact.email}?subject=Supervision%20enquiry`}>Supervision enquiries</More>

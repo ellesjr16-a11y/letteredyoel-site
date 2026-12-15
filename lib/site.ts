@@ -38,7 +38,7 @@ export const profiles: Profile[] = [
     name: 'Academic & Research',
     short: 'Academic',
     line: 'Prospective PhD researcher investigating epistemic identity and agency in AI-mediated environments.',
-    tags: 'Charles University · PhD · post-phenomenology',
+    tags: 'Prospective PhD · post-phenomenology · language',
   },
   {
     slug: 'creative',

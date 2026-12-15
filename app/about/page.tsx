@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const strands = [
   { word: 'Structure.', from: 'Product', text: 'DormDrop, Next Room, and and a Regional Security Operations Centre for EMEA.', links: [{ href: '/founder', label: 'The Founder' }, { href: '/business', label: 'Business & Product' }] },
-  { word: 'Depth.', from: 'Research', text: 'Epistemic identity and agency in AI-mediated environments. Charles University.', links: [{ href: '/academic', label: 'Academic & Research' }] },
+  { word: 'Depth.', from: 'Research', text: 'Epistemic identity and agency in AI-mediated environments. Prospective doctoral research.', links: [{ href: '/academic', label: 'Academic & Research' }] },
   { word: 'Voice.', from: 'Writing', text: 'Essays, a prologue and Yoel Lettered, the newsletter.', links: [{ href: '/writing', label: 'Writing' }] },
   { word: 'Breath.', from: 'Creative work', text: 'Documentary film, poetry and fiction.', links: [{ href: '/creative', label: 'The Creative' }, { href: '/poems', label: 'The Poems' }] },
 ];
