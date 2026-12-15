@@ -48,7 +48,7 @@ export default function Home() {
 
           <article className="tile dark">
             <h3 className="h2">Business &amp; Product</h3>
-            <p className="sub muted">Regional Security Operations Centre at Pinkerton CR. People, systems and institutions, at scale.</p>
+            <p className="sub muted">Regional Security Operations Centre for EMEA. People, systems and institutions, at scale.</p>
             <div className="links">
               <More href="/business">Learn more</More>
               <More href={`mailto:${contact.email}`}>Get in touch</More>
@@ -90,7 +90,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <h2 id="now-title" className="h2">Now.</h2>
-            <p className="sub muted">Prague, 2026. Currently at Pinkerton CR and DormDrop, and developing doctoral research.</p>
+            <p className="sub muted">Prague, 2026. Currently in security operations and building DormDrop, and developing doctoral research.</p>
           </div>
           <div className="now">
             {latest && (
@@ -215,7 +215,7 @@ export default function Home() {
             <div className="fact"><dt>Originally</dt><dd>Ghana</dd></div>
             <div className="fact"><dt>Labour market</dt><dd>Full Czech access<span>No sponsorship needed</span></dd></div>
             <div className="fact"><dt>Education</dt><dd>MA, Charles University<span>BA, Ghana Institute of Journalism</span></dd></div>
-            <div className="fact"><dt>Day role</dt><dd>RSOC Operator<span>Pinkerton CR, EMEA</span></dd></div>
+            <div className="fact"><dt>Day role</dt><dd>RSOC Operator<span>International corporate security, EMEA</span></dd></div>
             <div className="fact"><dt>Open to</dt><dd>Operations and leadership roles<span>AI and technology · Research · Collaboration</span></dd></div>
           </dl>
         </div>

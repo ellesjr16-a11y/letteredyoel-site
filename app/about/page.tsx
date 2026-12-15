@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 const strands = [
-  { word: 'Structure.', from: 'Product', text: 'DormDrop, Next Room, and the Regional Security Operations Centre for EMEA at Pinkerton CR.', links: [{ href: '/founder', label: 'The Founder' }, { href: '/business', label: 'Business & Product' }] },
+  { word: 'Structure.', from: 'Product', text: 'DormDrop, Next Room, and and a Regional Security Operations Centre for EMEA.', links: [{ href: '/founder', label: 'The Founder' }, { href: '/business', label: 'Business & Product' }] },
   { word: 'Depth.', from: 'Research', text: 'Epistemic identity and agency in AI-mediated environments. Charles University.', links: [{ href: '/academic', label: 'Academic & Research' }] },
   { word: 'Voice.', from: 'Writing', text: 'Essays, a prologue and Yoel Lettered, the newsletter.', links: [{ href: '/writing', label: 'Writing' }] },
   { word: 'Breath.', from: 'Creative work', text: 'Documentary film, poetry and fiction.', links: [{ href: '/creative', label: 'The Creative' }, { href: '/poems', label: 'The Poems' }] },
@@ -103,8 +103,8 @@ export default function About() {
             <div className="fact"><dt>Based in</dt><dd>Prague, Czech Republic</dd></div>
             <div className="fact"><dt>Originally</dt><dd>Ghana</dd></div>
             <div className="fact"><dt>Labour market</dt><dd>Full Czech access<span>No sponsorship needed</span></dd></div>
-            <div className="fact"><dt>Education</dt><dd>MA, Charles University<span>BA, Ghana Institute of Journalism</span></dd></div>
-            <div className="fact"><dt>Day role</dt><dd>RSOC Operator<span>Pinkerton CR, EMEA</span></dd></div>
+            <div className="fact"><dt>Education</dt><dd>MA, Charles University, 2025<span>BA, Ghana Institute of Journalism</span></dd></div>
+            <div className="fact"><dt>Day role</dt><dd>RSOC Operator<span>International corporate security, EMEA</span></dd></div>
             <div className="fact"><dt>Open to</dt><dd>Operations and leadership roles<span>AI and technology · Research · Collaboration</span></dd></div>
           </dl>
           <div className="about-actions" style={{ marginTop: 48 }}>

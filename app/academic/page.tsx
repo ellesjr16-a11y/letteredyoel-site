@@ -33,7 +33,8 @@ export default function Academic() {
         </p>
         <div className="actions">
           <a className="btn" href={supervise}>Contact for supervision enquiries</a>
-          <More href="/writing/prologue">Read the Prologue</More>
+          <More href={contact.thesis}>MA thesis</More>
+          <More href={contact.philpeople}>PhilPeople profile</More>
         </div>
       </section>
 
@@ -121,8 +122,8 @@ export default function Academic() {
               <div><h3 className="h4">PhD, research in development</h3><p className="muted">Charles University, Prague · area of interest</p><p className="body">Two research areas in active development: epistemic identity and agency in AI-mediated environments, and conceptual mediation across lifeworlds. Open to supervisory conversations with researchers working in adjacent areas.</p></div>
             </article>
             <article className="tl">
-              <p className="tl-when num">2022 – 2024<span className="muted">Completed</span></p>
-              <div><h3 className="h4">MA, Society, Communication and Media</h3><p className="muted">Charles University, Prague</p><p className="body">Graduate study at the intersection of communication, media and social inquiry, with specialised training in ethnomethodology, conversation analysis, membership categorisation analysis, qualitative social research, interactional sociology, discourse analysis, and identity construction and meaning-making.</p><p className="body"><em>Thesis:</em> Talking Identity: An Ethnomethodological Conversation Analysis of Status Enactment in an Actor Peer-Group Conversation. How people negotiate, construct and enact social status through talk.</p></div>
+              <p className="tl-when num">2025<span className="muted">Defended · Excellent</span></p>
+              <div><h3 className="h4">MA, Society, Communication and Media</h3><p className="muted">Charles University, Faculty of Social Sciences · Department of Sociology</p><p className="body">Graduate study at the intersection of communication, media and social inquiry, with specialised training in ethnomethodology, conversation analysis, membership categorisation analysis, qualitative social research, interactional sociology, discourse analysis, and identity construction and meaning-making.</p><p className="body"><em>Thesis:</em> Identity in Talk: Conversational-analytic Exploration of Status Enactment in Actors Peer Group Conversation. Defended 15 September 2025, graded Výborně (excellent).</p><p className="body muted">Using ethnomethodological conversation analysis and membership categorisation analysis on actors&rsquo; roundtable discussions, the thesis shows professional identity and status as achievements negotiated in talk. It proposes three pathways, communitisation, differentiation and reflexivity, with generational positioning running across them, carried by humour, storytelling and categories such as newcomer and veteran.</p><p className="body"><More href={contact.thesis}>Read the thesis at Charles University</More></p></div>
             </article>
             <article className="tl">
               <p className="tl-when">Earlier<span className="muted">Completed</span></p>

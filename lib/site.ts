@@ -4,6 +4,8 @@ export const contact = {
   substack: 'https://yoellettered.substack.com',
   subscribe: 'https://yoellettered.substack.com/subscribe',
   linkedin: 'https://www.linkedin.com/in/joel-kwasi-asare-apawu',
+  philpeople: 'https://philpeople.org/profiles/joel-kwasi-asare-apawu',
+  thesis: 'https://hdl.handle.net/20.500.11956/205849',
   dormdrop: 'https://dormdrop.cz',
   moyeni: 'https://moyeni.app',
 };
@@ -29,7 +31,7 @@ export const profiles: Profile[] = [
     name: 'Business & Product',
     short: 'Business',
     line: 'Regional Security Operations Centre for EMEA: incident assessment, operational response and stakeholder communication across distributed sites.',
-    tags: 'Pinkerton CR · RSOC · EMEA',
+    tags: 'Security operations · RSOC · EMEA',
   },
   {
     slug: 'academic',

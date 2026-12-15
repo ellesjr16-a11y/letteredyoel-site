@@ -1,5 +1,5 @@
 ---
-title: "Regional Security Operations Centre · Pinkerton CR"
+title: "Regional Security Operations Centre · EMEA"
 area: Business
 years: "2025–26"
 order: 2

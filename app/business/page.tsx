@@ -48,7 +48,7 @@ export default function Business() {
 
       <section className="section night" aria-labelledby="role-title">
         <div className="wrap">
-          <h2 id="role-title" className="h2">RSOC Operator, Pinkerton CR.</h2>
+          <h2 id="role-title" className="h2">RSOC Operator, EMEA.</h2>
           <p className="meta-line">Current role · 2025 – present</p>
           <p className="sub muted" style={{ marginTop: 14, maxWidth: 720 }}>
             Regional Security Operations Centre for EMEA, within an international corporate security environment.
@@ -72,7 +72,7 @@ export default function Business() {
               <p className="tl-when num">2025 – present<span className="muted">Current</span></p>
               <div>
                 <h3 className="h4">Regional Security Operations Centre (RSOC) Operator</h3>
-                <p className="muted">Pinkerton CR · EMEA</p>
+                <p className="muted">International corporate security · EMEA</p>
                 <p className="body">Monitoring security infrastructure, assessing incidents, coordinating operational responses and facilitating communication between stakeholders across geographically distributed EMEA locations.</p>
                 <ul className="body">{responsibilities.map((r) => <li key={r}>{r}</li>)}</ul>
                 <Tags items={['Incident management', 'Access control', 'CCTV', 'GDPR', 'EMEA', 'Stakeholder communication']} />

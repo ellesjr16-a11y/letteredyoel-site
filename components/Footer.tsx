@@ -44,6 +44,7 @@ export default function Footer({ crumb }: { crumb?: string }) {
               <li><Link href="/about">About</Link></li>
               <li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>
               <li><a href={contact.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href={contact.philpeople} target="_blank" rel="noopener noreferrer">PhilPeople</a></li>
               <li><a href={contact.substack} target="_blank" rel="noopener noreferrer">Yoel Lettered on Substack</a></li>
             </ul>
           </div>
