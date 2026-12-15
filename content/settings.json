@@ -1,9 +1,9 @@
 {
   "announcement": {
     "show": true,
-    "text": "The Poems collection and the Prologue are now live.",
-    "linkText": "Explore the writing",
-    "link": "/writing"
+    "text": "New essay: 9th, On Love and the Negotiation of Meaning.",
+    "linkText": "Read the essay",
+    "link": "/writing/9th-on-love"
   },
   "talks": [
     {
