@@ -133,7 +133,7 @@ export default function Home() {
           {work.map((w) => (
             <Link key={w.slug} href={w.href} className="wcard">
               <h3 className="h4">{w.title}</h3>
-              <span className="meta-line num">{w.area} · {w.years}</span>
+              <span className="meta-line num">{[w.area, w.years].filter(Boolean).join(' · ')}</span>
               <p>{w.summary}</p>
               <span className="more">{w.cta}<svg viewBox="0 0 10 16" aria-hidden="true"><path d="M2 1.5 8.5 8 2 14.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
             </Link>

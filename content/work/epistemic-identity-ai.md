@@ -1,7 +1,7 @@
 ---
 title: "Epistemic Identity in AI Environments"
 area: Academic
-years: "2025–26"
+years: "Prospective"
 order: 3
 summary: "Qualitative research interest in epistemic identity, agency and authorship in AI-mediated academic environments. Post-phenomenological framework."
 page: /academic

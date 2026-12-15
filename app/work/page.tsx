@@ -38,7 +38,7 @@ export default function WorkIndex() {
                     </span>
                   )}
                   <h2 className="h4">{w.title}</h2>
-                  <span className="meta-line num">{w.area} · {w.years}{w.video ? ' · Video' : ''}</span>
+                  <span className="meta-line num">{[w.area, w.years, w.video ? 'Video' : ''].filter(Boolean).join(' · ')}</span>
                   <p>{w.summary}</p>
                   <span className="more">{w.cta}{chev}</span>
                 </Link>
