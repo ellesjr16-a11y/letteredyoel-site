@@ -379,6 +379,12 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; text-decora
 .cols2 li { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .cols2 h3 { margin-bottom: 8px; }
 @media (max-width: 700px) { .cols2 { grid-template-columns: 1fr; } }
+.cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+.cols3 li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.cols3 h3 { margin-bottom: 8px; }
+@media (max-width: 834px) { .cols3 { grid-template-columns: 1fr; } }
+.tl ul.body { list-style: disc; padding-left: 1.2em; margin-top: 12px; }
+.tl ul.body li { margin: 4px 0; }
 
 .bigquote { font-size: clamp(28px, 3.6vw, 48px); line-height: 1.14; font-weight: 600; letter-spacing: -0.026em; text-wrap: balance; max-width: 980px; }
 .bigquote-cap { margin-top: 22px; }
@@ -604,3 +610,4 @@ table.framework { width: 100%; border-collapse: collapse; font-size: 17px; }
   .portrait { max-width: 460px; width: 100%; margin-inline: auto; }
 }
 .photo-credit { margin-top: 10px; font-size: 13px; color: var(--ink-2); }
+.about-roles { font-size: 17px; margin-top: 6px; }

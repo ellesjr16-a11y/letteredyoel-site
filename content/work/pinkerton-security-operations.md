@@ -1,9 +1,9 @@
 ---
-title: "Regional Security Operations · Pinkerton CR"
+title: "Regional Security Operations Centre · Pinkerton CR"
 area: Business
 years: "2025–26"
 order: 2
-summary: "Regional security operations across EMEA sites. Operational management and coordination at scale across multiple geographies."
+summary: "RSOC Operator for the EMEA region: monitoring security infrastructure, assessing incidents, coordinating responses and communicating with stakeholders across distributed sites."
 page: /business
 cta: "Business & Product"
 ---

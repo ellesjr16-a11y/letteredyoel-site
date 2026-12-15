@@ -7,11 +7,11 @@ import { contact } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'Joel Kwasi Asare-Apawu: a practice of thinking, making and noticing, at the intersection of systems, language and lived experience.',
+  description: 'Joel Kwasi Asare-Apawu: security operations professional, social researcher and emerging technology entrepreneur in Prague.',
 };
 
 const strands = [
-  { word: 'Structure.', from: 'Product', text: 'DormDrop, Next Room and regional security operations at Pinkerton CR.', links: [{ href: '/founder', label: 'The Founder' }, { href: '/business', label: 'Business & Product' }] },
+  { word: 'Structure.', from: 'Product', text: 'DormDrop, Next Room, and the Regional Security Operations Centre for EMEA at Pinkerton CR.', links: [{ href: '/founder', label: 'The Founder' }, { href: '/business', label: 'Business & Product' }] },
   { word: 'Depth.', from: 'Research', text: 'Epistemic identity and agency in AI-mediated environments. Charles University.', links: [{ href: '/academic', label: 'Academic & Research' }] },
   { word: 'Voice.', from: 'Writing', text: 'Essays, a prologue and Yoel Lettered, the newsletter.', links: [{ href: '/writing', label: 'Writing' }] },
   { word: 'Breath.', from: 'Creative work', text: 'Documentary film, poetry and fiction.', links: [{ href: '/creative', label: 'The Creative' }, { href: '/poems', label: 'The Poems' }] },
@@ -22,6 +22,7 @@ export default function About() {
     <>
       <section className="hero wrap">
         <p className="about-name">Joel Kwasi Asare-Apawu</p>
+        <p className="about-roles muted">Security operations · Social research · Emerging technology</p>
         <h1 className="display about-title">A practice of thinking, making and noticing.</h1>
         <p className="sub intro muted">Working at the intersection of systems, language and lived experience.</p>
         <div className="links">
@@ -77,7 +78,25 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="facts-title">
+      <section className="section" aria-labelledby="heading-title">
+        <div className="wrap">
+          <div className="section-head">
+            <h2 id="heading-title" className="h2">Where this is going.</h2>
+            <p className="sub muted" style={{ maxWidth: 780 }}>
+              Near term: wider professional responsibility, leadership and management skills, real fluency in software
+              development, and a place in the emerging AI economy. Longer term: an enterprise technology company,
+              originating from Africa, that brings together operational experience, research into how people work, and
+              the technology to build for it.
+            </p>
+          </div>
+          <p className="lede" style={{ maxWidth: 860 }}>
+            Technology, knowledge and organisational systems should, in the end, serve human flourishing, meaningful
+            participation and better ways of living together.
+          </p>
+        </div>
+      </section>
+
+      <section className="section gray-bg" aria-labelledby="facts-title">
         <div className="wrap">
           <h2 id="facts-title" className="h2">In brief.</h2>
           <dl className="facts">
@@ -85,8 +104,8 @@ export default function About() {
             <div className="fact"><dt>Originally</dt><dd>Ghana</dd></div>
             <div className="fact"><dt>Labour market</dt><dd>Full Czech access<span>No sponsorship needed</span></dd></div>
             <div className="fact"><dt>Education</dt><dd>MA, Charles University<span>BA, Ghana Institute of Journalism</span></dd></div>
-            <div className="fact"><dt>Day role</dt><dd>Regional Security Operations<span>Pinkerton CR, EMEA</span></dd></div>
-            <div className="fact"><dt>Open to</dt><dd>Regional security operations<span>Research · Collaboration</span></dd></div>
+            <div className="fact"><dt>Day role</dt><dd>RSOC Operator<span>Pinkerton CR, EMEA</span></dd></div>
+            <div className="fact"><dt>Open to</dt><dd>Operations and leadership roles<span>AI and technology · Research · Collaboration</span></dd></div>
           </dl>
           <div className="about-actions" style={{ marginTop: 48 }}>
             <a className="btn" href={`mailto:${contact.email}`}>Get in touch</a>

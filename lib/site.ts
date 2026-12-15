@@ -28,8 +28,8 @@ export const profiles: Profile[] = [
     slug: 'business',
     name: 'Business & Product',
     short: 'Business',
-    line: 'Regional security operations across EMEA: operational activity, stakeholder management and security infrastructure at scale.',
-    tags: 'Pinkerton CR · Regional security operations · EMEA',
+    line: 'Regional Security Operations Centre for EMEA: incident assessment, operational response and stakeholder communication across distributed sites.',
+    tags: 'Pinkerton CR · RSOC · EMEA',
   },
   {
     slug: 'academic',

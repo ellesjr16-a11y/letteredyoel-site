@@ -103,6 +103,7 @@ export default function Academic() {
       <section className="section gray-bg">
         <div className="wrap">
           <div className="section-head"><h2 className="h2">Methodological orientation.</h2></div>
+          <p className="sub muted" style={{ maxWidth: 820, marginTop: -8, marginBottom: 40 }}>Trained in ethnomethodology, conversation analysis and membership categorisation analysis: how meaning, identity and status are made, moment by moment, in interaction.</p>
           <div className="grid3">
             <div><h3 className="h4">Interpretive Phenomenological Analysis</h3><p className="muted">Idiographic, phenomenological. Attends to individual sense-making before moving to cross-case themes. Suited to tracing how people construct meaning from lived experience.</p></div>
             <div><h3 className="h4">Comparative Phenomenological Method</h3><p className="muted">For the cross-cultural philosophy area: examining concepts within their original linguistic contexts, then comparing with translated equivalents in Anglophone philosophical discourse.</p></div>
@@ -121,7 +122,7 @@ export default function Academic() {
             </article>
             <article className="tl">
               <p className="tl-when num">2022 – 2024<span className="muted">Completed</span></p>
-              <div><h3 className="h4">MA, Society, Communication and Media</h3><p className="muted">Charles University, Prague</p><p className="body">Graduate study at the intersection of media theory, communication and social inquiry.</p></div>
+              <div><h3 className="h4">MA, Society, Communication and Media</h3><p className="muted">Charles University, Prague</p><p className="body">Graduate study at the intersection of communication, media and social inquiry, with specialised training in ethnomethodology, conversation analysis, membership categorisation analysis, qualitative social research, interactional sociology, discourse analysis, and identity construction and meaning-making.</p><p className="body"><em>Thesis:</em> Talking Identity: An Ethnomethodological Conversation Analysis of Status Enactment in an Actor Peer-Group Conversation. How people negotiate, construct and enact social status through talk.</p></div>
             </article>
             <article className="tl">
               <p className="tl-when">Earlier<span className="muted">Completed</span></p>
@@ -139,7 +140,7 @@ export default function Academic() {
           </div>
           <div>
             <h2 className="h4">Adjacent interests</h2>
-            <ul>{['Science and technology studies (STS)', 'AI ethics and governance', 'Media theory and communication', 'EdTech and institutional change', 'Philosophy of mind and cognition'].map((s) => <li key={s}>{s}</li>)}</ul>
+            <ul>{['Science and technology studies (STS)', 'AI ethics and governance', 'Media theory and communication', 'EdTech and institutional change', 'Philosophy of mind and cognition', 'Hermeneutics and epistemology', 'Conversation analysis and interactional sociology'].map((s) => <li key={s}>{s}</li>)}</ul>
           </div>
         </div>
       </section>
