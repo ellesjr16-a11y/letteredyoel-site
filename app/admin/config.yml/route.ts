@@ -46,6 +46,12 @@ collections:
       - { label: Type, name: kind, widget: select, options: [Essay, Prologue], default: Essay }
       - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", picker_utc: true, hint: "The newest essay appears on the home page" }
       - { label: Standfirst, name: dek, widget: text, hint: "The line under the title" }
+      - { label: Category, name: category, widget: string, required: false, hint: "For example Literary Philosophy. Shown above the title." }
+      - { label: Editorial reference, name: reference, widget: string, required: false, hint: "For example LY-L01" }
+      - { label: Show the full date, name: exact_date, widget: boolean, required: false, default: false }
+      - { label: Featured quotation, name: quote, widget: text, required: false, hint: "Used for the social sharing card. Also turns on the share links." }
+      - { label: Search title, name: seo_title, widget: string, required: false }
+      - { label: Search description, name: meta_description, widget: text, required: false }
       - { label: Card text, name: card, widget: text, required: false, hint: "Shown on the home page and in the writing list. Leave empty to use the standfirst." }
       - { label: Reading length, name: length, widget: string, required: false, hint: "For example ~1,200 words" }
       - { label: Tags, name: tags, widget: list, required: false }

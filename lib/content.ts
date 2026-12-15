@@ -34,6 +34,8 @@ function toDate(v: unknown): Date | null {
 }
 const monthYear = (d: Date | null) =>
   d ? d.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
+const fullDate = (d: Date | null) =>
+  d ? d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
 
 // Markdown: a quote that starts with a bold line on its own is shown as a definition card.
 const md = new Marked({
@@ -66,6 +68,14 @@ export type Essay = {
   substack?: string;
   tags: string[];
   html: string;
+  // Optional publication details (used by newer essays).
+  isoDate?: string;
+  category?: string;
+  reference?: string;
+  quote?: string;
+  seoTitle?: string;
+  metaDescription?: string;
+  share: boolean;
 };
 
 export function getEssays(): Essay[] {
@@ -80,7 +90,7 @@ export function getEssays(): Essay[] {
         dek: str(data.dek),
         summary: data.summary ? str(data.summary) : undefined,
         card: str(data.card) || [str(data.dek), str(data.summary)].filter(Boolean).join(' '),
-        date: monthYear(d),
+        date: data.exact_date === true ? fullDate(d) : monthYear(d),
         sortDate: d?.getTime() ?? 0,
         length: str(data.length),
         concepts: Array.isArray(data.concepts)
@@ -89,6 +99,13 @@ export function getEssays(): Essay[] {
         substack: data.substack ? str(data.substack) : undefined,
         tags: list(data.tags),
         html: renderMarkdown(body),
+        isoDate: d ? d.toISOString().slice(0, 10) : undefined,
+        category: data.category ? str(data.category) : undefined,
+        reference: data.reference ? str(data.reference) : undefined,
+        quote: data.quote ? str(data.quote) : undefined,
+        seoTitle: data.seo_title ? str(data.seo_title) : undefined,
+        metaDescription: data.meta_description ? str(data.meta_description) : undefined,
+        share: data.share === true || Boolean(data.quote),
       } satisfies Essay;
     })
     .sort((a, b) => b.sortDate - a.sortDate);

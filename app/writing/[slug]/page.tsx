@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { Chevron, More } from '@/components/ui';
 import { contact } from '@/lib/site';
 import { getEssays } from '@/lib/content';
+import ShareLinks from '@/components/ShareLinks';
 
 const essays = getEssays();
 
@@ -16,7 +17,21 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const e = essays.find((x) => x.slug === slug);
-  return e ? { title: e.title, description: e.dek } : {};
+  if (!e) return {};
+  const url = `/writing/${e.slug}`;
+  const title = e.seoTitle ?? e.title;
+  const description = e.metaDescription ?? e.dek;
+  const images = e.quote ? [{ url: `/og/${e.slug}`, width: 1200, height: 630, alt: e.quote }] : undefined;
+  return {
+    title: e.seoTitle ? { absolute: e.seoTitle } : e.title,
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      type: 'article', url, title, description, siteName: 'Lettered Yoel', locale: 'en_GB',
+      publishedTime: e.isoDate, authors: ['Joel Kwasi Asare-Apawu'], tags: e.tags, images,
+    },
+    twitter: { card: images ? 'summary_large_image' : 'summary', title, description, images: images?.map((i) => i.url) },
+  };
 }
 
 export default async function EssayPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -28,17 +43,26 @@ export default async function EssayPage({ params }: { params: Promise<{ slug: st
     <article>
       <header className="read-head wrap">
         <Link href="/writing" className="back"><Chevron />All writing</Link>
-        <h1 className="h1">{e.title}</h1>
+        {e.category && <p className="read-kicker">{e.category}{e.reference && <span>{e.reference}</span>}</p>}
+        <h1 className={e.category ? 'h1 read-title' : 'h1'}>{e.title}</h1>
         <p className="lede muted">{e.dek}</p>
-        <p className="meta"><strong>Joel Kwasi Asare-Apawu</strong><span>{e.kind}</span><span>{e.date}</span><span>{e.length}</span></p>
+        <p className="meta">
+          <strong>{e.category ? 'By ' : ''}Joel Kwasi Asare-Apawu</strong>
+          {!e.category && <span>{e.kind}</span>}
+          {e.isoDate && e.category ? <time dateTime={e.isoDate}>{e.date}</time> : <span>{e.date}</span>}
+          <span>{e.length}</span>
+        </p>
       </header>
-      <div className="wrap">
-        <dl className="concepts" aria-label="Key concepts">
-          {e.concepts.map((c) => (<div key={c.term} className="concept"><dt>{c.term}</dt><dd>{c.text}</dd></div>))}
-        </dl>
-      </div>
+      {e.concepts.length > 0 && (
+        <div className="wrap">
+          <dl className="concepts" aria-label="Key concepts">
+            {e.concepts.map((c) => (<div key={c.term} className="concept"><dt>{c.term}</dt><dd>{c.text}</dd></div>))}
+          </dl>
+        </div>
+      )}
       <div className="prose">
-        <div className="prose-body" dangerouslySetInnerHTML={{ __html: e.html }} />
+        <div className="prose-body" lang="en-GB" dangerouslySetInnerHTML={{ __html: e.html }} />
+        {e.share && <ShareLinks path={`/writing/${e.slug}`} title={`${e.title}: ${e.dek}`} />}
         <div className="byline">
           <h2 className="h4">Joel Kwasi Asare-Apawu</h2>
           <p>Product owner, founder, researcher and writer. Based in Prague. Working at the intersection of systems, language and lived experience.</p>
